@@ -3,6 +3,9 @@
 Plateforme web de mise en relation de services locaux et de prise de rendez-vous en Tunisie (+216).
 Conçue fidèlement selon le modèle de domaine UML, le backlog Scrum et les maquettes d'IHM du tableau blanc.
 
+Démo en ligne : https://yassinebouazizi-dev.github.io/fixa-web/
+
+
 ---
 
 ## 🚀 Démarrage Rapide
@@ -10,7 +13,7 @@ Conçue fidèlement selon le modèle de domaine UML, le backlog Scrum et les maq
 Dans le dossier `fixa-web` :
 
 ```bash
-# 1. Installer les dépendances (déjà fait)
+# 1. Installer les dépendances
 npm install
 
 # 2. Lancer l'application complète (Backend API + Frontend)
